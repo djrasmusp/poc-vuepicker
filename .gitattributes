@@ -1,0 +1,26 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# Source code
+*.js text eol=lf
+*.vue text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.html text eol=lf
+
+# Package files
+package.json text eol=lf
+package-lock.json text eol=lf
+
+# Config files
+*.config.js text eol=lf
+vite.config.js text eol=lf
+vitest.config.js text eol=lf
+
+# Documentation
+README.md text eol=lf
+*.md text eol=lf
+
+# Git files
+.gitignore text eol=lf
+.gitattributes text eol=lf
