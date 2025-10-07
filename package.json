@@ -1,0 +1,25 @@
+{
+  "name": "vue-datepicker-form",
+  "version": "1.0.0",
+  "description": "Vue 3 form with datepickers using @vuepic/vue-datepicker",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest",
+    "test:ui": "vitest --ui"
+  },
+  "dependencies": {
+    "@vuepic/vue-datepicker": "^6.0.0",
+    "date-fns": "^4.1.0",
+    "vue": "^3.4.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.0",
+    "@vitest/ui": "^3.2.4",
+    "jsdom": "^27.0.0",
+    "vite": "^5.0.0",
+    "vitest": "^3.2.4"
+  }
+}
